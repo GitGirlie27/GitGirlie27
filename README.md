@@ -13,7 +13,7 @@
 
 <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning%20Developer-BB78D6?style=for-the-badge&labelColor=382044" alt="AI and Machine Learning Developer" />
 
-AI student exploring Machine Learning, Computer Vision and NLP, with a creative mind and a passion for technology. ✨
+AI/Machine Learning Engineer, Computer Vision and NLP, with a creative mind and a passion for technology. ✨
 
 ---
 
